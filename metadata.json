@@ -1,0 +1,6 @@
+{
+  "name": "GreenSense",
+  "description": "AI-powered plant recognition, care guides, garden journal, real-time IoT sensors, and plant disease risk forecasting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
